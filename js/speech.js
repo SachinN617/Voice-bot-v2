@@ -4,7 +4,7 @@ const SpeechRecognition =
 
 const recognition = new SpeechRecognition();
 recognition.lang = "en-US";
-recognition.interimResults = false;
+recognition.interimResults = true;
 
 // ElevenLabs Text-to-Speech (via Backend Proxy)
 async function speak(text) {

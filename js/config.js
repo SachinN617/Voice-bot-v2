@@ -10,4 +10,3 @@ const VOICE_ID = "MwUMLXurEzSN7bIfIdXF" //Tripthi
 //"T8lgQl6x5PSdhmmWx42m" male
 //"Xb7hH8MSUJpSbSDYk0k2";  Bella (female)
 
-let QUESTIONS = [];
